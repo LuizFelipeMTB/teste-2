@@ -1,0 +1,15 @@
+Capas da página inicial — WebP horizontal, preferencialmente 990 × 660 px.
+
+Sublimação — sublimacao.webp
+Transfer — transfer.webp
+Gravação e Corte a Laser — laser.webp
+Impressão 3D — impressao-3d.webp
+Gráfica Rápida — grafica-rapida.webp
+Comunicação Visual — comunicacao-visual.webp
+Papelaria Personalizada — papelaria.webp
+MDF — mdf.webp
+Peças acrílicas — pecas-acrilicas.webp
+Personalizados — personalizados.webp
+Outros — outros.webp
+
+Gravação a laser também usa laser.webp. Para novas categorias, consulte o nome exibido no painel. Substitua a capa mantendo o nome. Sem capa, o site busca a foto de um produto ativo.
